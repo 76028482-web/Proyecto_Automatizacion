@@ -1,1 +1,1 @@
-print("Nueva funcion agregada en rama y desarrollo")
+print("Automatizacion: version 2 con mejoras")
